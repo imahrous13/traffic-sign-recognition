@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" role="img" aria-labelledby="title desc">
+  <title id="title">E8 performance highlights</title>
+  <desc id="desc">97.92 percent test accuracy, 96.10 percent macro F1, 43 classes, and 9 experiments.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1d28"/>
+      <stop offset="1" stop-color="#12333f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ce3cc" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7ce3cc" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7ce3cc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="188" rx="24" fill="url(#bg)" stroke="#1f4b57" stroke-width="2"/>
+  <rect x="300" y="30" width="600" height="2" rx="1" fill="url(#accent)" opacity="0.55"/>
+  <g stroke="#2a5660" stroke-width="1" opacity="0.85">
+    <path d="M300 46V148M600 46V148M900 46V148"/>
+  </g>
+  <g text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <g transform="translate(150 0)">
+      <text x="0" y="98" fill="#ffffff" font-size="46" font-weight="750" letter-spacing="-1">97.92%</text>
+      <text x="0" y="139" fill="#b7ccd3" font-size="15" font-weight="600" letter-spacing="1.2">TEST ACCURACY</text>
+    </g>
+    <g transform="translate(450 0)">
+      <text x="0" y="98" fill="#ffffff" font-size="46" font-weight="750" letter-spacing="-1">96.10%</text>
+      <text x="0" y="139" fill="#b7ccd3" font-size="15" font-weight="600" letter-spacing="1.2">MACRO F1</text>
+    </g>
+    <g transform="translate(750 0)">
+      <text x="0" y="98" fill="#ffffff" font-size="46" font-weight="750">43</text>
+      <text x="0" y="139" fill="#b7ccd3" font-size="15" font-weight="600" letter-spacing="1.2">CLASSES</text>
+    </g>
+    <g transform="translate(1050 0)">
+      <text x="0" y="98" fill="#ffffff" font-size="46" font-weight="750">9</text>
+      <text x="0" y="139" fill="#b7ccd3" font-size="15" font-weight="600" letter-spacing="1.2">EXPERIMENTS</text>
+    </g>
+  </g>
+  <rect x="52" y="151" width="196" height="3" rx="1.5" fill="#7ce3cc" opacity="0.75"/>
+  <rect x="952" y="151" width="196" height="3" rx="1.5" fill="#7ce3cc" opacity="0.75"/>
+</svg>

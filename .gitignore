@@ -1,0 +1,40 @@
+# Local dataset and archives (not needed for Streamlit deployment)
+data/
+
+# Course PDFs
+*.pdf
+
+# Duplicate root copy; canonical training history is results/training_histories.json
+/training_histories.json
+
+# Keep only the two deployed models
+models/*
+!models/best_model.keras
+!models/model_e7.keras
+
+# Python caches and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.log
+*.bak
+~$*
+
+# Virtual environments and local secrets
+.venv/
+venv/
+env/
+ENV/
+.env
+.streamlit/secrets.toml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp

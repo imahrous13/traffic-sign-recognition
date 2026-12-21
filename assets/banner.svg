@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Traffic Sign Recognition</title>
+  <desc id="desc">Dark navy banner with teal road illustration and computer vision corner brackets.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091923"/>
+      <stop offset="0.55" stop-color="#0e2430"/>
+      <stop offset="1" stop-color="#143f4a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2b8f85" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#2b8f85" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ce3cc" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#7ce3cc" stop-opacity="0.65"/>
+      <stop offset="0.7" stop-color="#7ce3cc" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#7ce3cc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect width="1200" height="320" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#glow)" transform="translate(220 0)"/>
+    <g stroke="#7ce3cc" stroke-opacity="0.055" stroke-width="1">
+      <path d="M0 64H1200M0 128H1200M0 192H1200M0 256H1200"/>
+      <path d="M80 0V320M160 0V320M240 0V320M320 0V320M400 0V320M480 0V320M560 0V320M640 0V320M720 0V320M800 0V320M880 0V320M960 0V320M1040 0V320M1120 0V320"/>
+    </g>
+
+    <g transform="translate(640 28) scale(1.25)">
+      <circle cx="323" cy="76" r="97" fill="#153743"/>
+      <path d="M62 180L217 88L261 116L371 51L480 118V180Z" fill="#1a4951"/>
+      <path d="M90 180L275 111L333 134L440 87V180Z" fill="#216161"/>
+      <path d="M135 180L287 119H301L409 180Z" fill="#0c1d29"/>
+      <path d="M154 180L289 119M392 180L300 119" stroke="#7ce3cc" stroke-width="3"/>
+      <path d="M271 180L294 119" stroke="#ffffff" stroke-width="4" stroke-dasharray="16 11 8 6 4 4"/>
+      <path d="M344 65V172" stroke="#abc6ca" stroke-width="7"/>
+      <circle cx="344" cy="68" r="49" fill="#f7fcfb"/>
+      <circle cx="344" cy="68" r="44" fill="#0965c6"/>
+      <path d="M324 48L362 86M335 86H362V59" fill="none" stroke="#ffffff" stroke-width="11"/>
+    </g>
+
+    <g fill="none" stroke="#7ce3cc" stroke-width="2.5" stroke-linecap="round" opacity="0.58">
+      <path d="M956 50V34H972M1116 50V34H1100M956 186V202H972M1116 186V202H1100"/>
+      <path d="M1004 116H1084M1044 76V156" stroke-dasharray="4 8" opacity="0.55"/>
+    </g>
+
+    <text x="64" y="88" fill="#80e3ce" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.2">GTSRB / COMPUTER VISION</text>
+    <text x="64" y="153" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="750" letter-spacing="-1.4">Traffic Sign Recognition</text>
+    <text x="64" y="194" fill="#d7e4e9" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400">German Traffic Sign Recognition Benchmark</text>
+    <text x="64" y="236" fill="#9db9c1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.4">43 CLASSES  ·  64 × 64 RGB  ·  GRAD-CAM</text>
+
+    <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#1f4b57" stroke-width="2"/>
+    <rect x="56" y="266" width="300" height="2" rx="1" fill="url(#edge)"/>
+  </g>
+</svg>

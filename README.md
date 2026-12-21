@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/imahrous13/traffic-sign-recognition"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"></a>
-  <img src="https://img.shields.io/badge/Live%20Application-Coming%20Soon-6b7c85?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Application - Coming Soon">
+  <a href="https://traffic-sign-recognitions.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Application-Open-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Live Streamlit Application"></a>
   <a href="notebook.ipynb"><img src="https://img.shields.io/badge/Jupyter%20Notebook-Open-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Open Jupyter Notebook"></a>
   <a href="presentation.pptx"><img src="https://img.shields.io/badge/Presentation-Open-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Open Presentation"></a>
   <img src="https://img.shields.io/badge/Video%20Walkthrough-Coming%20Soon-6b7c85?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Walkthrough - Coming Soon">
@@ -358,4 +358,4 @@ Main Epsilon AI GitHub account: [https://github.com/epsilonai](https://github.co
 
 **Ibrahim Mohamed Mahrous**
 
-Streamlit deployment and walkthrough video links will be added once available.
+Walkthrough video link will be added once available.

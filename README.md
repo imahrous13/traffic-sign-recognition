@@ -311,6 +311,7 @@ traffic-sign-recognition/
 │   ├── error_analysis.png
 │   ├── gradcam_examples.png
 │   ├── model_comparison.png
+│   ├── social_preview.png
 │   ├── stats.svg
 │   └── training_curves.png
 ├── models/

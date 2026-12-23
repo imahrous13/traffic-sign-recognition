@@ -40,6 +40,5 @@ Thumbs.db
 *.swp
 
 # Local-only project files
-/.devcontainer/
 /Video/
 /Ibrahim_Mahrous_Traffic_Sign_Recognition.txt
